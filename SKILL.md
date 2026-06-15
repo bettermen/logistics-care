@@ -7,7 +7,16 @@ description: >-
   Triggers: 物流延迟, 快递延迟, 发货超时, 物流异常, 安抚短信, 催发货,
   物流检测, 订单物流查询, 批量查快递, 物流提醒, logistics delay,
   shipping delay, delivery notification, 电商物流, 发货提醒.
+version: "1.0.0"
 agent_created: true
+metadata:
+  openclaw:
+    requires:
+      bins:
+        - python.exe
+        - requests
+    emoji: "📦"
+    homepage: https://github.com/bettermen/logistics-care
 allowed-tools:
   - Read
   - Write
